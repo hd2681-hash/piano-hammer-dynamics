@@ -1,0 +1,45 @@
+{
+  "G": 9.666666666666666,
+  "I_eff": 0.018765336443051405,
+  "downweight_N": 0.47166669285663215,
+  "touches": {
+    "pp": {
+      "F_N": 1.0,
+      "t_letoff_ms": 104.92105152931623,
+      "t_strike_ms": 108.93645642101902,
+      "key_speed_at_letoff_m_s": 0.17389224864407796,
+      "hammer_omega_at_strike_rad_s": 6.698761480572972,
+      "crown_speed_at_strike_m_s": 0.896833829600865,
+      "hammer_angular_momentum_at_strike": 0.0011781325338996711,
+      "string_impulse_Ns": 0.017439617019089047,
+      "t_caught_ms": 135.51126258160113
+    },
+    "mf": {
+      "F_N": 5.0,
+      "t_letoff_ms": 35.95516919342714,
+      "t_strike_ms": 37.31986268339936,
+      "key_speed_at_letoff_m_s": 0.5021242216553109,
+      "hammer_omega_at_strike_rad_s": 20.0888588538421,
+      "crown_speed_at_strike_m_s": 2.6895073470598394,
+      "hammer_angular_momentum_at_strike": 0.0035330916398900467,
+      "string_impulse_Ns": 0.05229951921374819,
+      "t_caught_ms": 47.98532788219821
+    },
+    "ff": {
+      "F_N": 20.0,
+      "t_letoff_ms": 17.319802399366473,
+      "t_strike_ms": 17.976643593795856,
+      "key_speed_at_letoff_m_s": 1.0408320435937615,
+      "hammer_omega_at_strike_rad_s": 41.816807835842305,
+      "crown_speed_at_strike_m_s": 5.598456971764601,
+      "hammer_angular_momentum_at_strike": 0.007354455285221265,
+      "string_impulse_Ns": 0.1088662606860805,
+      "t_caught_ms": 23.226629912840945
+    }
+  },
+  "checks": {
+    "velocity_vs_numerical_derivative_rel_err": 3.737950026714781e-09,
+    "free_flight_energy_drift_rel": 9.342883315149255e-16,
+    "work_energy_rel_err": 0.0002900038541915436
+  }
+}

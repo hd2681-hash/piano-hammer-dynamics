@@ -1,0 +1,52 @@
+{
+  "units": "SI (kg, m, kg m^2); positions are in each body's own frame at rest",
+  "key": {
+    "mass": 0.11891215419757181,
+    "com_body": [
+      -0.018524707204801365,
+      0.0016787464170239363
+    ],
+    "I_pivot_zz": 0.00233096414431359,
+    "pivot_world": [
+      0.0,
+      0.0
+    ],
+    "finger_point_body": [
+      -0.24,
+      0.015
+    ]
+  },
+  "hammer": {
+    "mass": 0.014140837960868693,
+    "com_body": [
+      0.10053098193977535,
+      0.0038360231193131154
+    ],
+    "I_pivot_zz": 0.00017587318750135597,
+    "pivot_world": [
+      0.156,
+      0.09
+    ],
+    "strike_point_body": [
+      0.13,
+      0.032
+    ],
+    "knuckle_body": [
+      0.018000000000000002,
+      -0.0055
+    ]
+  },
+  "geometry": {
+    "capstan_x": 0.17400000000000002,
+    "blow_distance": 0.047,
+    "string_contact_y": 0.169,
+    "key_dip_at_bed": 0.01
+  },
+  "densities_kg_m3": {
+    "basswood (key)": 450.0,
+    "acrylic (keytop)": 1190.0,
+    "brass (capstan)": 8500.0,
+    "maple (shank, butt, knuckle)": 700.0,
+    "felt + molding (head)": 800.0
+  }
+}
